@@ -1,1 +1,1 @@
-- [Screenshots](/screenshots)
+- [Screenshots](https://github.com/radicallyopensecurity/keycloak-ros-theme/wiki/Screenshots)
